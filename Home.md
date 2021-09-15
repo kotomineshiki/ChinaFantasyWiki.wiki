@@ -1,1 +1,3 @@
-Welcome to the ChinaFantasyWiki wiki!
+世界观
+势力
+角色
